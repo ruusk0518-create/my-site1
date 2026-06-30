@@ -237,6 +237,10 @@ img {
 	display: block;
 }
 
+.cntR{
+margin-top: 20px;
+}
+
 a img {
 	border: none;
 }
